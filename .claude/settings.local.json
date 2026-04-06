@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make run:*)",
+      "Bash(make rebuild:*)",
+      "Bash(python3 results/plot_results.py)",
+      "Bash(pip3 install:*)",
+      "Bash(./build/gnss_engine)"
+    ]
+  }
+}

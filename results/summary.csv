@@ -1,0 +1,16 @@
+metric,value,unit
+total_epochs,3600,epochs
+converged,3600,epochs
+mean_lat,39.984745541,deg
+mean_lon,-76.738541830,deg
+mean_height,42.3089,m
+std_north,38.9079,m
+std_east,32.6143,m
+std_up,83.0933,m
+horiz_1sigma,50.7693,m
+mean_pdop,2.4258,-
+min_pdop,1.7287,-
+max_pdop,3.3310,-
+mean_rms,190.3509,m
+min_rms,157.2502,m
+max_rms,316.5820,m
